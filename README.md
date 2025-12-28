@@ -13,8 +13,6 @@ Atualmente estou focando em:
 - **C#** e **.NET** - Desenvolvimento backend
 - **ASP.NET Core** - APIs e aplicações web
 - **JavaScript** - Desenvolvimento web
-- **Python** - Automação e scripts
-- **SQL** - Banco de dados
 
 ## 📂 Estrutura
 
