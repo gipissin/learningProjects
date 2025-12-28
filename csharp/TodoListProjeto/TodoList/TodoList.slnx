@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TODOListPortuguese/TODOListPortuguese.csproj" Id="e4b5e31e-4165-4250-8e4f-bf2029aeff88" />
+  <Project Path="TodoList.csproj" />
+</Solution>
